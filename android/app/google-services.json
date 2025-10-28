@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "841854339050",
+    "project_id": "hospitech-6f77f",
+    "storage_bucket": "hospitech-6f77f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841854339050:android:08d5e19b75de79f7b91493",
+        "android_client_info": {
+          "package_name": "com.hptech"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3b2hGKC3pdVfa55T1jygE9qYdOlFx3Ro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
